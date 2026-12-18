@@ -1,0 +1,17 @@
+{
+  "name": "gutter-desktop",
+  "version": "1.0.0",
+  "description": "Gutter – manga, manhwa and manhua reader",
+  "author": "Gutter",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --publish never" },
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.0.0" },
+  "build": {
+    "appId": "app.gutter.desktop",
+    "productName": "Gutter",
+    "files": ["main.js", "www/**"],
+    "win": { "target": ["nsis", "portable"] },
+    "mac": { "target": "dmg", "category": "public.app-category.entertainment" },
+    "linux": { "target": "AppImage", "category": "Graphics" }
+  }
+}
